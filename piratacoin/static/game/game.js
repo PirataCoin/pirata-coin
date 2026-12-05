@@ -11,7 +11,7 @@
 
 /* ---- Enlaces oficiales ---- */
 const TELEGRAM_CHANNEL = 'https://t.me/Pirata_Coin_Canal'; // canal oficial (enlace estable)
-const PIRATA_COIN_WEB_URL = 'https://dogeton2025.github.io/pirata-coin/'; // web oficial de Pirata Coin (GitHub Pages)
+const PIRATA_COIN_WEB_URL = 'https://piratacoin.github.io/pirata-coin/'; // web oficial de Pirata Coin (GitHub Pages)
                                 // El botón PIRATA COIN abre esta web; si alguna vez se vacía,
                                 // vuelve a abrir el canal de Telegram como respaldo.
 
